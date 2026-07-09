@@ -1,0 +1,5428 @@
+{
+  "products": [
+    {
+      "id": "bcards",
+      "cat": "Company Stationery",
+      "name": "Business Cards",
+      "accent": "nv",
+      "blurb": "Crisp, colour-true cards on premium stock — the handshake before the handshake.",
+      "sides": true,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard 90×54",
+          "mult": 1
+        },
+        {
+          "name": "Square 55×55",
+          "mult": 1.05
+        },
+        {
+          "name": "Mini 85×40",
+          "mult": 0.95
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Matt 350gsm",
+          "mult": 1
+        },
+        {
+          "name": "Silk 400gsm",
+          "mult": 1.15,
+          "sub": "heavier"
+        },
+        {
+          "name": "Soft-touch 400gsm",
+          "mult": 1.55
+        },
+        {
+          "name": "Cotton textured",
+          "mult": 1.7
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Gold foil",
+          "mult": 2.1
+        },
+        {
+          "name": "Rounded corners",
+          "mult": 1.15
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Pantone spot",
+          "mult": 1.3
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500,
+        1000
+      ],
+      "icon": "credit-card",
+      "leadDays": 3,
+      "basePrice": 9,
+      "minQty": 100,
+      "step": 50,
+      "unit": "cards",
+      "image": "/api/images/img_d9003621b4565015"
+    },
+    {
+      "id": "letterhead",
+      "cat": "Company Stationery",
+      "name": "Letterheads",
+      "accent": "cy",
+      "blurb": "On-brand A4 letterheads printed to exact Pantone, ready for the boardroom.",
+      "sides": true,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Bond 120gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Conqueror laid",
+          "mult": 1.6,
+          "sub": "premium"
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Pantone spot",
+          "mult": 1.25
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500
+      ],
+      "icon": "file-text",
+      "leadDays": 3,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 50,
+      "unit": "sheets",
+      "image": "/api/images/img_feb61ce9f603a0b9"
+    },
+    {
+      "id": "brochure",
+      "cat": "Corporate Marketing",
+      "name": "Corporate Brochures",
+      "accent": "mg",
+      "blurb": "Multi-page brochures with sharp imagery and rich, consistent colour.",
+      "sides": false,
+      "setup": 800,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        },
+        {
+          "name": "Square 210×210",
+          "mult": 1.1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Gloss 130gsm",
+          "mult": 1
+        },
+        {
+          "name": "Silk 170gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Uncoated 250gsm",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.25
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV cover",
+          "mult": 1.5
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500,
+        1000
+      ],
+      "icon": "book-open",
+      "leadDays": 4,
+      "basePrice": 65,
+      "minQty": 100,
+      "step": 50,
+      "unit": "copies",
+      "image": "/api/images/img_95f2caef8685403f"
+    },
+    {
+      "id": "flyers",
+      "cat": "Corporate Marketing",
+      "name": "Folded Flyers",
+      "accent": "cy",
+      "blurb": "High-impact flyers and leaflets for campaigns, launches and events.",
+      "sides": true,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "A5",
+          "mult": 1
+        },
+        {
+          "name": "A4",
+          "mult": 1.6
+        },
+        {
+          "name": "DL",
+          "mult": 0.8
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Gloss 130gsm",
+          "mult": 1
+        },
+        {
+          "name": "Silk 170gsm",
+          "mult": 1.15
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500,
+        1000,
+        5000
+      ],
+      "icon": "layers",
+      "leadDays": 3,
+      "basePrice": 18,
+      "minQty": 100,
+      "step": 100,
+      "unit": "flyers",
+      "image": "/api/images/img_599f8fbe95a3dc31"
+    },
+    {
+      "id": "posters",
+      "cat": "Corporate Marketing",
+      "name": "Posters",
+      "accent": "yl",
+      "blurb": "Large, vivid posters in photo-grade colour for walls and windows.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "A2",
+          "mult": 1
+        },
+        {
+          "name": "A1",
+          "mult": 1.7
+        },
+        {
+          "name": "A0",
+          "mult": 2.8
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Gloss 150gsm",
+          "mult": 1
+        },
+        {
+          "name": "Photo satin 200gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Lamination",
+          "mult": 1.3
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        25,
+        50,
+        100
+      ],
+      "icon": "image",
+      "leadDays": 2,
+      "basePrice": 250,
+      "minQty": 10,
+      "step": 5,
+      "unit": "posters",
+      "image": "/api/images/img_4838a1811c8f2575"
+    },
+    {
+      "id": "rollup",
+      "cat": "Large Format Printing",
+      "name": "Roll-up Banners",
+      "accent": "mg",
+      "blurb": "Retractable roll-up banners with a premium stand — set up in seconds.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "0.85 × 2m",
+          "mult": 1
+        },
+        {
+          "name": "1 × 2m",
+          "mult": 1.15
+        },
+        {
+          "name": "1.2 × 2m",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Premium vinyl + stand",
+          "mult": 1
+        },
+        {
+          "name": "Eco vinyl + stand",
+          "mult": 0.85
+        },
+        {
+          "name": "Premium + deluxe base",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "icon": "flag",
+      "leadDays": 2,
+      "basePrice": 6500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "banners",
+      "image": "/api/images/img_a522a1a9de3f7603"
+    },
+    {
+      "id": "vinyl",
+      "cat": "Large Format Printing",
+      "name": "Vinyl Banners",
+      "accent": "cy",
+      "blurb": "Heavy-duty outdoor banners priced per square metre, finished to spec.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "440gsm frontlit",
+          "mult": 1
+        },
+        {
+          "name": "510gsm heavy",
+          "mult": 1.25
+        },
+        {
+          "name": "Mesh banner",
+          "mult": 1.15
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1
+        },
+        {
+          "name": "Pole pockets",
+          "mult": 1.1
+        },
+        {
+          "name": "Reinforced corners",
+          "mult": 1.08
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        2,
+        4,
+        6,
+        10
+      ],
+      "icon": "flag",
+      "leadDays": 2,
+      "basePrice": 1200,
+      "minQty": 1,
+      "step": 1,
+      "unit": "m²",
+      "image": "/api/images/img_afd999d947a9f953"
+    },
+    {
+      "id": "profile",
+      "cat": "Publications",
+      "name": "Company Profiles",
+      "accent": "nv",
+      "blurb": "Perfect-bound company profiles that make the right first impression.",
+      "sides": false,
+      "setup": 1500,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 150gsm + 300gsm cover",
+          "mult": 1
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.2
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "icon": "book",
+      "leadDays": 5,
+      "basePrice": 380,
+      "minQty": 50,
+      "step": 10,
+      "unit": "copies",
+      "image": "/api/images/img_8cc60091282d9910"
+    },
+    {
+      "id": "calendar",
+      "cat": "Year-Long Promotions",
+      "name": "Calendars",
+      "accent": "yl",
+      "blurb": "Wall, desk and tent calendars that keep your brand in view all year.",
+      "sides": false,
+      "setup": 600,
+      "sizes": [
+        {
+          "name": "Wall A3",
+          "mult": 1
+        },
+        {
+          "name": "Desk tent",
+          "mult": 0.8
+        },
+        {
+          "name": "Wall A2",
+          "mult": 1.4
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 250gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 300gsm",
+          "mult": 1.15
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Wiro bound",
+          "mult": 1
+        },
+        {
+          "name": "Wiro + hanger",
+          "mult": 1.08
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "calendar",
+      "leadDays": 4,
+      "basePrice": 280,
+      "minQty": 50,
+      "step": 10,
+      "unit": "calendars",
+      "image": "/api/images/img_96eac9f34ab950ae"
+    },
+    {
+      "id": "notebook",
+      "cat": "Year-Long Promotions",
+      "name": "Branded Notebooks",
+      "accent": "mg",
+      "blurb": "Custom notebooks with foil or debossed logos — gifting that lasts.",
+      "sides": false,
+      "setup": 700,
+      "sizes": [
+        {
+          "name": "A5",
+          "mult": 1
+        },
+        {
+          "name": "A6",
+          "mult": 0.75
+        },
+        {
+          "name": "B5",
+          "mult": 1.25
+        }
+      ],
+      "stocks": [
+        {
+          "name": "PU leather cover",
+          "mult": 1
+        },
+        {
+          "name": "Kraft cover",
+          "mult": 0.85
+        },
+        {
+          "name": "Hardback cloth",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil logo",
+          "mult": 1.3
+        },
+        {
+          "name": "Deboss logo",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "icon": "book",
+      "leadDays": 5,
+      "basePrice": 320,
+      "minQty": 50,
+      "step": 10,
+      "unit": "books",
+      "image": "/api/images/img_90fd983e3faf1b01"
+    },
+    {
+      "id": "stickers",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Labels & Stickers",
+      "accent": "cy",
+      "blurb": "Die-cut and kiss-cut stickers and labels in any shape, indoor or outdoor.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Round 50mm",
+          "mult": 1
+        },
+        {
+          "name": "Square 50mm",
+          "mult": 1
+        },
+        {
+          "name": "Custom die-cut",
+          "mult": 1.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Gloss vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Matt vinyl",
+          "mult": 1.05
+        },
+        {
+          "name": "Clear vinyl",
+          "mult": 1.15
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Kiss-cut",
+          "mult": 1
+        },
+        {
+          "name": "Die-cut singles",
+          "mult": 1.15
+        },
+        {
+          "name": "Domed (resin)",
+          "mult": 1.7
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500,
+        1000
+      ],
+      "icon": "tag",
+      "leadDays": 3,
+      "basePrice": 14,
+      "minQty": 100,
+      "step": 100,
+      "unit": "stickers",
+      "image": "/api/images/img_b1d95a1375921239"
+    },
+    {
+      "id": "apparel",
+      "cat": "Promotional Items",
+      "name": "Branded Apparel",
+      "accent": "nv",
+      "blurb": "T-shirts, polos and hoodies, screen-printed, DTF or embroidered.",
+      "sides": false,
+      "setup": 1000,
+      "sizes": [
+        {
+          "name": "T-shirt",
+          "mult": 1
+        },
+        {
+          "name": "Polo shirt",
+          "mult": 1.25
+        },
+        {
+          "name": "Hoodie",
+          "mult": 1.9
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Cotton 180gsm",
+          "mult": 1
+        },
+        {
+          "name": "Premium 220gsm",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen print",
+          "mult": 1
+        },
+        {
+          "name": "DTF full-colour",
+          "mult": 1.2
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "1–2 colours",
+          "mult": 1
+        },
+        {
+          "name": "Full colour",
+          "mult": 1.25
+        }
+      ],
+      "qtyPresets": [
+        10,
+        25,
+        50,
+        100
+      ],
+      "icon": "shirt",
+      "leadDays": 5,
+      "basePrice": 850,
+      "minQty": 10,
+      "step": 5,
+      "unit": "pieces",
+      "image": "/api/images/img_71cc27ca8f10a8f1"
+    },
+    {
+      "id": "folders",
+      "cat": "Corporate Marketing",
+      "name": "Presentation Folders",
+      "accent": "gd",
+      "blurb": "A4 pocket folders that hold proposals and tender documents in style.",
+      "sides": false,
+      "setup": 1200,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Matt lamination",
+          "mult": 1
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 0.96
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.4
+        },
+        {
+          "name": "Foil",
+          "mult": 1.8
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "icon": "folder",
+      "leadDays": 4,
+      "basePrice": 130,
+      "minQty": 50,
+      "step": 10,
+      "unit": "folders",
+      "image": "/api/images/img_efae8619cabb8a55"
+    },
+    {
+      "id": "tickets",
+      "cat": "Event Promotions",
+      "name": "Event Tickets",
+      "accent": "mg",
+      "blurb": "Sequentially-numbered, perforated tickets with anti-copy security options.",
+      "sides": true,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "DL slip",
+          "mult": 1
+        },
+        {
+          "name": "Custom",
+          "mult": 1.1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 250gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 300gsm",
+          "mult": 1.12
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbering + perforation",
+          "mult": 1.2
+        },
+        {
+          "name": "Numbering only",
+          "mult": 1.1
+        },
+        {
+          "name": "Plain",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        250,
+        500,
+        1000
+      ],
+      "icon": "ticket",
+      "leadDays": 3,
+      "basePrice": 16,
+      "minQty": 100,
+      "step": 100,
+      "unit": "tickets",
+      "image": "/api/images/img_b103c1002da24364"
+    },
+    {
+      "id": "envelopes",
+      "cat": "Company Stationery",
+      "name": "Envelopes",
+      "accent": "nv",
+      "blurb": "Branded DL, C5 and C4 envelopes printed to exact corporate colour.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "mail",
+      "leadDays": 3,
+      "basePrice": 14,
+      "minQty": 100,
+      "step": 50,
+      "unit": "envelopes",
+      "image": "/api/images/img_4ed927661a627cbc"
+    },
+    {
+      "id": "comp-slips",
+      "cat": "Company Stationery",
+      "name": "Complimentary Slips",
+      "accent": "cy",
+      "blurb": "With-compliments slips that match your letterhead, down to the Pantone.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "sticky-note",
+      "leadDays": 3,
+      "basePrice": 8,
+      "minQty": 100,
+      "step": 50,
+      "unit": "slips",
+      "image": "/api/images/img_5ba47f9d1470df5c"
+    },
+    {
+      "id": "doc-folders",
+      "cat": "Company Stationery",
+      "name": "Document Folders",
+      "accent": "mg",
+      "blurb": "Sturdy document folders for proposals, reports and onboarding packs.",
+      "sides": false,
+      "setup": 800,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "folder",
+      "leadDays": 4,
+      "basePrice": 95,
+      "minQty": 50,
+      "step": 25,
+      "unit": "folders",
+      "image": "/api/images/img_047f6651702f2124"
+    },
+    {
+      "id": "custom-files",
+      "cat": "Company Stationery",
+      "name": "Custom Files",
+      "accent": "yl",
+      "blurb": "Bespoke box and lever-arch files, fully branded inside and out.",
+      "sides": false,
+      "setup": 900,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "folder-open",
+      "leadDays": 5,
+      "basePrice": 120,
+      "minQty": 50,
+      "step": 25,
+      "unit": "files",
+      "image": "/api/images/img_cba12aab4e61e57f"
+    },
+    {
+      "id": "invoice-books",
+      "cat": "Accounting Stationery",
+      "name": "Invoice / Delivery Note Books",
+      "accent": "gd",
+      "blurb": "Carbonless, sequentially-numbered invoice and delivery note books.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "NCR carbonless 2-ply",
+          "mult": 1
+        },
+        {
+          "name": "NCR 3-ply",
+          "mult": 1.4
+        },
+        {
+          "name": "Bond 1-ply",
+          "mult": 0.8
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbered + glued pad",
+          "mult": 1
+        },
+        {
+          "name": "Numbered + perforated",
+          "mult": 1.12
+        },
+        {
+          "name": "Book-bound + duplicate",
+          "mult": 1.2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black + 1 spot colour",
+          "mult": 1
+        },
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1.3
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "receipt",
+      "leadDays": 4,
+      "basePrice": 350,
+      "minQty": 10,
+      "step": 5,
+      "unit": "books",
+      "image": "/api/images/img_b58c91cfa536aa7a"
+    },
+    {
+      "id": "lpo-books",
+      "cat": "Accounting Stationery",
+      "name": "LPO Books",
+      "accent": "nv",
+      "blurb": "Local purchase order books in duplicate or triplicate, numbered to order.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "NCR carbonless 2-ply",
+          "mult": 1
+        },
+        {
+          "name": "NCR 3-ply",
+          "mult": 1.4
+        },
+        {
+          "name": "Bond 1-ply",
+          "mult": 0.8
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbered + glued pad",
+          "mult": 1
+        },
+        {
+          "name": "Numbered + perforated",
+          "mult": 1.12
+        },
+        {
+          "name": "Book-bound + duplicate",
+          "mult": 1.2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black + 1 spot colour",
+          "mult": 1
+        },
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1.3
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "clipboard-list",
+      "leadDays": 4,
+      "basePrice": 350,
+      "minQty": 10,
+      "step": 5,
+      "unit": "books",
+      "image": "/api/images/img_d5c8d64fa6058610"
+    },
+    {
+      "id": "receipt-books",
+      "cat": "Accounting Stationery",
+      "name": "Receipts / Cash Sale Books",
+      "accent": "cy",
+      "blurb": "Official receipt and cash-sale books — numbered, perforated and bound.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "NCR carbonless 2-ply",
+          "mult": 1
+        },
+        {
+          "name": "NCR 3-ply",
+          "mult": 1.4
+        },
+        {
+          "name": "Bond 1-ply",
+          "mult": 0.8
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbered + glued pad",
+          "mult": 1
+        },
+        {
+          "name": "Numbered + perforated",
+          "mult": 1.12
+        },
+        {
+          "name": "Book-bound + duplicate",
+          "mult": 1.2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black + 1 spot colour",
+          "mult": 1
+        },
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1.3
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "receipt",
+      "leadDays": 4,
+      "basePrice": 320,
+      "minQty": 10,
+      "step": 5,
+      "unit": "books",
+      "image": "/api/images/img_2c4fd64828039ea8"
+    },
+    {
+      "id": "petty-cash",
+      "cat": "Accounting Stationery",
+      "name": "Petty Cash Voucher Pads",
+      "accent": "mg",
+      "blurb": "Petty cash voucher pads, glued and numbered for a clean paper trail.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "NCR carbonless 2-ply",
+          "mult": 1
+        },
+        {
+          "name": "NCR 3-ply",
+          "mult": 1.4
+        },
+        {
+          "name": "Bond 1-ply",
+          "mult": 0.8
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbered + glued pad",
+          "mult": 1
+        },
+        {
+          "name": "Numbered + perforated",
+          "mult": 1.12
+        },
+        {
+          "name": "Book-bound + duplicate",
+          "mult": 1.2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black + 1 spot colour",
+          "mult": 1
+        },
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1.3
+        }
+      ],
+      "qtyPresets": [
+        20,
+        40,
+        100
+      ],
+      "icon": "wallet",
+      "leadDays": 4,
+      "basePrice": 180,
+      "minQty": 20,
+      "step": 10,
+      "unit": "pads",
+      "image": "/api/images/img_d76b185cee8aa4d4"
+    },
+    {
+      "id": "preprinted-forms",
+      "cat": "Accounting Stationery",
+      "name": "Pre-Printed Forms",
+      "accent": "yl",
+      "blurb": "Standardised business forms printed to your exact layout.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "file-text",
+      "leadDays": 4,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 50,
+      "unit": "forms",
+      "image": "/api/images/img_57657b28df6e3ac2"
+    },
+    {
+      "id": "multiply-forms",
+      "cat": "Accounting Stationery",
+      "name": "Single & Multi-ply Forms",
+      "accent": "gd",
+      "blurb": "Single and multi-ply continuous or pad forms for any process.",
+      "sides": false,
+      "setup": 450,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "NCR carbonless 2-ply",
+          "mult": 1
+        },
+        {
+          "name": "NCR 3-ply",
+          "mult": 1.4
+        },
+        {
+          "name": "Bond 1-ply",
+          "mult": 0.8
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Numbered + glued pad",
+          "mult": 1
+        },
+        {
+          "name": "Numbered + perforated",
+          "mult": 1.12
+        },
+        {
+          "name": "Book-bound + duplicate",
+          "mult": 1.2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black + 1 spot colour",
+          "mult": 1
+        },
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1.3
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "files",
+      "leadDays": 5,
+      "basePrice": 22,
+      "minQty": 100,
+      "step": 50,
+      "unit": "sets",
+      "image": "/api/images/img_01b1063e67e0e562"
+    },
+    {
+      "id": "bin-cards",
+      "cat": "Accounting Stationery",
+      "name": "Bin Cards",
+      "accent": "nv",
+      "blurb": "Stores and inventory bin cards for accurate stock control.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "layers",
+      "leadDays": 3,
+      "basePrice": 9,
+      "minQty": 100,
+      "step": 50,
+      "unit": "cards",
+      "image": "/api/images/img_9e962295de5cd9a1"
+    },
+    {
+      "id": "file-labels",
+      "cat": "Accounting Stationery",
+      "name": "File Labels",
+      "accent": "cy",
+      "blurb": "Adhesive file and spine labels, printed and ready to apply.",
+      "sides": false,
+      "setup": 200,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "tag",
+      "leadDays": 3,
+      "basePrice": 6,
+      "minQty": 100,
+      "step": 100,
+      "unit": "labels",
+      "image": "/api/images/img_5c096c92bfc80754"
+    },
+    {
+      "id": "company-signage",
+      "cat": "Corporate Marketing",
+      "name": "Company Signage",
+      "accent": "mg",
+      "blurb": "Reception, wayfinding and office signage built and finished to spec.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "signpost",
+      "leadDays": 5,
+      "basePrice": 4500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "signs",
+      "image": "/api/images/img_13edb5b56450aad2"
+    },
+    {
+      "id": "leaflets",
+      "cat": "Corporate Marketing",
+      "name": "Leaflets",
+      "accent": "yl",
+      "blurb": "Single-sheet leaflets for handouts, inserts and mailers.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "layers",
+      "leadDays": 3,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 100,
+      "unit": "leaflets",
+      "image": "/api/images/img_d5bad679d48684dc"
+    },
+    {
+      "id": "conference-pads",
+      "cat": "Corporate Marketing",
+      "name": "Conference Pads",
+      "accent": "gd",
+      "blurb": "Branded conference and note pads for events, training and AGMs.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "notebook",
+      "leadDays": 4,
+      "basePrice": 120,
+      "minQty": 50,
+      "step": 25,
+      "unit": "pads",
+      "image": "/api/images/img_4f3b750adb61d101"
+    },
+    {
+      "id": "announcement-cards",
+      "cat": "Event Promotions",
+      "name": "Announcement Cards",
+      "accent": "nv",
+      "blurb": "Save-the-dates and announcements that set the tone for the day.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "megaphone",
+      "leadDays": 4,
+      "basePrice": 35,
+      "minQty": 50,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_b5c4d59d38619de9"
+    },
+    {
+      "id": "event-programmes",
+      "cat": "Event Promotions",
+      "name": "Event Programmes",
+      "accent": "cy",
+      "blurb": "Order-of-service and event programmes, folded and finished.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "book-open",
+      "leadDays": 4,
+      "basePrice": 45,
+      "minQty": 50,
+      "step": 25,
+      "unit": "programmes",
+      "image": "/api/images/img_856b25fce2a73779"
+    },
+    {
+      "id": "greeting-cards",
+      "cat": "Event Promotions",
+      "name": "Greeting Cards",
+      "accent": "mg",
+      "blurb": "Corporate and seasonal greeting cards with matching envelopes.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "heart",
+      "leadDays": 4,
+      "basePrice": 40,
+      "minQty": 50,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_0de7602c4382befc"
+    },
+    {
+      "id": "invitation-cards",
+      "cat": "Event Promotions",
+      "name": "Invitation Cards",
+      "accent": "yl",
+      "blurb": "Premium invitation cards — foiled, embossed or laser-cut to taste.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "mail",
+      "leadDays": 4,
+      "basePrice": 45,
+      "minQty": 50,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_fd12f61b9be469dd"
+    },
+    {
+      "id": "wedding-cards",
+      "cat": "Event Promotions",
+      "name": "Wedding Cards",
+      "accent": "gd",
+      "blurb": "Wedding invitation suites with foil, lace-cut and pocketfold options.",
+      "sides": false,
+      "setup": 450,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "heart",
+      "leadDays": 5,
+      "basePrice": 70,
+      "minQty": 50,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_5653517fc951f50c"
+    },
+    {
+      "id": "bar-coasters",
+      "cat": "Hospitality Stationery",
+      "name": "Bar Coasters",
+      "accent": "nv",
+      "blurb": "Absorbent printed coasters that keep your brand on every table.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "disc",
+      "leadDays": 4,
+      "basePrice": 18,
+      "minQty": 100,
+      "step": 50,
+      "unit": "coasters",
+      "image": "/api/images/img_33bf0c0a09289476"
+    },
+    {
+      "id": "dnd-cards",
+      "cat": "Hospitality Stationery",
+      "name": "Do Not Disturb Cards",
+      "accent": "cy",
+      "blurb": "Door-hanger DND and make-up-room cards for hotels and lodges.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "bed",
+      "leadDays": 4,
+      "basePrice": 30,
+      "minQty": 50,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_ada4906b6165679a"
+    },
+    {
+      "id": "guest-books",
+      "cat": "Hospitality Stationery",
+      "name": "Guest Comment Books",
+      "accent": "mg",
+      "blurb": "Bound guest comment and feedback books, branded to the property.",
+      "sides": false,
+      "setup": 600,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "book",
+      "leadDays": 5,
+      "basePrice": 450,
+      "minQty": 10,
+      "step": 5,
+      "unit": "books",
+      "image": "/api/images/img_3e2e22d160d48c66"
+    },
+    {
+      "id": "menus",
+      "cat": "Hospitality Stationery",
+      "name": "Menus",
+      "accent": "yl",
+      "blurb": "Food, drinks and room-service menus — laminated or in covers.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        25,
+        50,
+        125
+      ],
+      "icon": "utensils",
+      "leadDays": 4,
+      "basePrice": 80,
+      "minQty": 25,
+      "step": 25,
+      "unit": "menus",
+      "image": "/api/images/img_d6624d5297c4933a"
+    },
+    {
+      "id": "promo-leaflets",
+      "cat": "Hospitality Stationery",
+      "name": "Promotional Leaflets",
+      "accent": "gd",
+      "blurb": "In-room and front-desk promotional leaflets for offers and activities.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "layers",
+      "leadDays": 3,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 100,
+      "unit": "leaflets",
+      "image": "/api/images/img_d05f856a26b61a1e"
+    },
+    {
+      "id": "vouchers",
+      "cat": "Hospitality Stationery",
+      "name": "Meal & Gift Vouchers",
+      "accent": "nv",
+      "blurb": "Numbered, secure meal and gift vouchers you can sell with confidence.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "ticket",
+      "leadDays": 4,
+      "basePrice": 35,
+      "minQty": 50,
+      "step": 25,
+      "unit": "vouchers",
+      "image": "/api/images/img_2791f9b65f1867e5"
+    },
+    {
+      "id": "tent-cards",
+      "cat": "Hospitality Stationery",
+      "name": "Tent Cards",
+      "accent": "cy",
+      "blurb": "Table tent cards for specials, Wi-Fi codes and table numbers.",
+      "sides": false,
+      "setup": 350,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        25,
+        50,
+        125
+      ],
+      "icon": "triangle",
+      "leadDays": 4,
+      "basePrice": 45,
+      "minQty": 25,
+      "step": 25,
+      "unit": "cards",
+      "image": "/api/images/img_863450915cbd87e0"
+    },
+    {
+      "id": "tradeshow-graphics",
+      "cat": "Large Format Printing",
+      "name": "Trade Show Stand Graphics",
+      "accent": "mg",
+      "blurb": "Full exhibition stand graphics — pop-up, modular and custom builds.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "image",
+      "leadDays": 6,
+      "basePrice": 12000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "stands",
+      "image": "/api/images/img_4225fbaae5b64f6d"
+    },
+    {
+      "id": "events-signage",
+      "cat": "Large Format Printing",
+      "name": "Meetings & Events Signage",
+      "accent": "yl",
+      "blurb": "Directional and branded signage for conferences and events.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "signpost",
+      "leadDays": 4,
+      "basePrice": 3500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "signs",
+      "image": "/api/images/img_bcfb938c52b1d8c1"
+    },
+    {
+      "id": "fabric-banners",
+      "cat": "Large Format Printing",
+      "name": "Fabric & Vinyl Banners",
+      "accent": "gd",
+      "blurb": "Crease-resistant fabric and durable vinyl banners, any size.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "flag",
+      "leadDays": 3,
+      "basePrice": 1500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "banners",
+      "image": "/api/images/img_d7e9327fa28b2d83"
+    },
+    {
+      "id": "teardrop-banners",
+      "cat": "Large Format Printing",
+      "name": "Tear Drop Banners",
+      "accent": "nv",
+      "blurb": "Outdoor teardrop flags with base — they hold shape in the wind.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "flag",
+      "leadDays": 3,
+      "basePrice": 8500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "banners",
+      "image": "/api/images/img_294f8e36ef033e68"
+    },
+    {
+      "id": "vinyl-signs",
+      "cat": "Large Format Printing",
+      "name": "Vinyl Signs",
+      "accent": "cy",
+      "blurb": "Cut and printed vinyl signage for windows, walls and vehicles.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "sticker",
+      "leadDays": 4,
+      "basePrice": 2500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "signs",
+      "image": "/api/images/img_9142cdbc2eda6629"
+    },
+    {
+      "id": "safety-signage",
+      "cat": "Large Format Printing",
+      "name": "Reflective Safety Signage",
+      "accent": "mg",
+      "blurb": "Reflective and photoluminescent safety and statutory signage.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "triangle-alert",
+      "leadDays": 4,
+      "basePrice": 2200,
+      "minQty": 1,
+      "step": 1,
+      "unit": "signs",
+      "image": "/api/images/img_e143f9b4cd30832b"
+    },
+    {
+      "id": "signboards",
+      "cat": "Large Format Printing",
+      "name": "Signboards",
+      "accent": "yl",
+      "blurb": "Rigid signboards in ACM, foamex and acrylic, mounted and ready.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "signpost",
+      "leadDays": 5,
+      "basePrice": 6500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "boards",
+      "image": "/api/images/img_60f7887a2fb52624"
+    },
+    {
+      "id": "event-backdrops",
+      "cat": "Large Format Printing",
+      "name": "Event Backdrops",
+      "accent": "gd",
+      "blurb": "Step-and-repeat and stage backdrops with frames or tension stands.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "image",
+      "leadDays": 5,
+      "basePrice": 9000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "backdrops",
+      "image": "/api/images/img_88ab97f38ccc04c2"
+    },
+    {
+      "id": "vehicle-branding",
+      "cat": "Large Format Printing",
+      "name": "Vehicle Branding",
+      "accent": "nv",
+      "blurb": "Partial and full vehicle wraps, fitted by our installation team.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "car",
+      "leadDays": 6,
+      "basePrice": 18000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "vehicles",
+      "image": "/api/images/img_53c4cd363350b0c8"
+    },
+    {
+      "id": "canvas",
+      "cat": "Large Format Printing",
+      "name": "Photo to Canvas Printing",
+      "accent": "cy",
+      "blurb": "Gallery-wrapped canvas prints from your photography and artwork.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.5
+        },
+        {
+          "name": "Extra-large",
+          "mult": 2.2
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Frontlit vinyl",
+          "mult": 1
+        },
+        {
+          "name": "Mesh",
+          "mult": 1.1
+        },
+        {
+          "name": "Fabric",
+          "mult": 1.25
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Standard finish",
+          "mult": 1
+        },
+        {
+          "name": "Hemmed + eyelets",
+          "mult": 1.08
+        },
+        {
+          "name": "Mounted / framed",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1,
+        2,
+        5
+      ],
+      "icon": "image",
+      "leadDays": 4,
+      "basePrice": 2500,
+      "minQty": 1,
+      "step": 1,
+      "unit": "canvases",
+      "image": "/api/images/img_1878ad8cd781e814"
+    },
+    {
+      "id": "bookmarks",
+      "cat": "Year-Long Promotions",
+      "name": "Bookmarks",
+      "accent": "mg",
+      "blurb": "Laminated bookmarks — handy, keepable brand reminders.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "bookmark",
+      "leadDays": 3,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 50,
+      "unit": "bookmarks",
+      "image": "/api/images/img_0b7143ad9fcaccd2"
+    },
+    {
+      "id": "diaries",
+      "cat": "Year-Long Promotions",
+      "name": "Corporate Diaries",
+      "accent": "yl",
+      "blurb": "Custom corporate diaries with foil or debossed logos and tabbed sections.",
+      "sides": false,
+      "setup": 800,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "book",
+      "leadDays": 6,
+      "basePrice": 380,
+      "minQty": 50,
+      "step": 25,
+      "unit": "diaries",
+      "image": "/api/images/img_d3acafee5c884fbc"
+    },
+    {
+      "id": "annual-reports",
+      "cat": "Publications",
+      "name": "Annual Reports",
+      "accent": "gd",
+      "blurb": "Perfect-bound annual reports printed to investor-grade standards.",
+      "sides": false,
+      "setup": 1500,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "file-text",
+      "leadDays": 6,
+      "basePrice": 450,
+      "minQty": 50,
+      "step": 10,
+      "unit": "copies",
+      "image": "/api/images/img_f9fabde90adaecf5"
+    },
+    {
+      "id": "educational-books",
+      "cat": "Publications",
+      "name": "Educational Books",
+      "accent": "nv",
+      "blurb": "Textbooks, workbooks and readers — print and bind at scale.",
+      "sides": false,
+      "setup": 1200,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "graduation-cap",
+      "leadDays": 7,
+      "basePrice": 280,
+      "minQty": 100,
+      "step": 50,
+      "unit": "books",
+      "image": "/api/images/img_cfe7f0bfbe390777"
+    },
+    {
+      "id": "newsletters",
+      "cat": "Publications",
+      "name": "Newsletters",
+      "accent": "cy",
+      "blurb": "Internal and external newsletters, stitched and trimmed.",
+      "sides": false,
+      "setup": 500,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "newspaper",
+      "leadDays": 4,
+      "basePrice": 35,
+      "minQty": 100,
+      "step": 50,
+      "unit": "copies",
+      "image": "/api/images/img_3994c39cebc82f15"
+    },
+    {
+      "id": "magazines",
+      "cat": "Publications",
+      "name": "Magazines",
+      "accent": "mg",
+      "blurb": "Full-colour magazines, perfect-bound or saddle-stitched.",
+      "sides": false,
+      "setup": 1500,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "book-open",
+      "leadDays": 6,
+      "basePrice": 180,
+      "minQty": 100,
+      "step": 50,
+      "unit": "copies",
+      "image": "/api/images/img_d61562321f909ba6"
+    },
+    {
+      "id": "catalogues",
+      "cat": "Publications",
+      "name": "Product Catalogues",
+      "accent": "yl",
+      "blurb": "Product and price catalogues that make ranges easy to sell.",
+      "sides": false,
+      "setup": 1200,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "book",
+      "leadDays": 6,
+      "basePrice": 220,
+      "minQty": 100,
+      "step": 50,
+      "unit": "copies",
+      "image": "/api/images/img_575d7bd721e402f8"
+    },
+    {
+      "id": "training-material",
+      "cat": "Publications",
+      "name": "Training Material",
+      "accent": "gd",
+      "blurb": "Manuals, handouts and workbook sets for training and induction.",
+      "sides": false,
+      "setup": 800,
+      "sizes": [
+        {
+          "name": "A4",
+          "mult": 1
+        },
+        {
+          "name": "A5",
+          "mult": 0.7
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Silk 130gsm + cover",
+          "mult": 1
+        },
+        {
+          "name": "Gloss 150gsm + cover",
+          "mult": 1.15
+        },
+        {
+          "name": "Uncoated 170gsm",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Saddle-stitch",
+          "mult": 1
+        },
+        {
+          "name": "Perfect bound",
+          "mult": 1.3
+        },
+        {
+          "name": "Wire-O",
+          "mult": 1.25
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "graduation-cap",
+      "leadDays": 5,
+      "basePrice": 150,
+      "minQty": 50,
+      "step": 25,
+      "unit": "sets",
+      "image": "/api/images/img_51dbca1cf4002cef"
+    },
+    {
+      "id": "domed-labels",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Domed Labels",
+      "accent": "nv",
+      "blurb": "Resin-domed labels with a glossy, premium, hard-wearing finish.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "badge",
+      "leadDays": 4,
+      "basePrice": 35,
+      "minQty": 100,
+      "step": 50,
+      "unit": "labels",
+      "image": "/api/images/img_bdf427b6e59f5a56"
+    },
+    {
+      "id": "tags",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Tags",
+      "accent": "cy",
+      "blurb": "Swing tags and price tags, strung and finished to your spec.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Large",
+          "mult": 1.3
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Art 300gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 350gsm",
+          "mult": 1.15
+        },
+        {
+          "name": "Textured",
+          "mult": 1.35
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Spot-UV",
+          "mult": 1.5
+        },
+        {
+          "name": "Foil",
+          "mult": 2
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "tag",
+      "leadDays": 3,
+      "basePrice": 12,
+      "minQty": 100,
+      "step": 50,
+      "unit": "tags",
+      "image": "/api/images/img_e0ae7fa8c0aeeffb"
+    },
+    {
+      "id": "laundry-list",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Laundry Lists",
+      "accent": "mg",
+      "blurb": "Hotel laundry list pads, numbered and bound for housekeeping.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "list",
+      "leadDays": 3,
+      "basePrice": 18,
+      "minQty": 100,
+      "step": 50,
+      "unit": "pads",
+      "image": "/api/images/img_a26dcc033e7e54d6"
+    },
+    {
+      "id": "placemats",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Paper Place Mats",
+      "accent": "yl",
+      "blurb": "Printed paper place mats — a fresh branded surface every cover.",
+      "sides": false,
+      "setup": 250,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "square",
+      "leadDays": 3,
+      "basePrice": 9,
+      "minQty": 100,
+      "step": 100,
+      "unit": "mats",
+      "image": "/api/images/img_cffc3fe9e111d5dd"
+    },
+    {
+      "id": "sanitary-bags",
+      "cat": "Labels, Tags & Stickers",
+      "name": "Sanitary Bags",
+      "accent": "gd",
+      "blurb": "Discreet branded sanitary bags for hotel and washroom amenities.",
+      "sides": false,
+      "setup": 200,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Bond 100gsm",
+          "mult": 1
+        },
+        {
+          "name": "Art 150gsm",
+          "mult": 1.2
+        },
+        {
+          "name": "Art 250gsm",
+          "mult": 1.4
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        },
+        {
+          "name": "Matt lamination",
+          "mult": 1.2
+        },
+        {
+          "name": "Gloss lamination",
+          "mult": 1.18
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        },
+        {
+          "name": "Black only",
+          "mult": 0.8
+        }
+      ],
+      "qtyPresets": [
+        100,
+        200,
+        500
+      ],
+      "icon": "shopping-bag",
+      "leadDays": 3,
+      "basePrice": 8,
+      "minQty": 100,
+      "step": 100,
+      "unit": "bags",
+      "image": "/api/images/img_7bce6b2306506980"
+    },
+    {
+      "id": "exec-gifts",
+      "cat": "Promotional Items",
+      "name": "Executive Gifts",
+      "accent": "nv",
+      "blurb": "Premium executive gifts, sourced and branded for the people who matter.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "gift",
+      "leadDays": 6,
+      "basePrice": 850,
+      "minQty": 10,
+      "step": 5,
+      "unit": "gifts",
+      "image": "/api/images/img_40754f301723ac18"
+    },
+    {
+      "id": "bags-cases",
+      "cat": "Promotional Items",
+      "name": "Bags & Cases",
+      "accent": "cy",
+      "blurb": "Branded bags, backpacks and laptop cases for teams and giveaways.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "briefcase",
+      "leadDays": 6,
+      "basePrice": 650,
+      "minQty": 10,
+      "step": 5,
+      "unit": "pieces",
+      "image": "/api/images/img_94ffda4391a665cd"
+    },
+    {
+      "id": "embroidery",
+      "cat": "Promotional Items",
+      "name": "Embroidery",
+      "accent": "mg",
+      "blurb": "Crisp, durable logo embroidery on caps, polos, fleeces and bags.",
+      "sides": false,
+      "setup": 500,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "shirt",
+      "leadDays": 5,
+      "basePrice": 350,
+      "minQty": 10,
+      "step": 5,
+      "unit": "pieces",
+      "image": "/api/images/img_52653267534ddea4"
+    },
+    {
+      "id": "gift-sets",
+      "cat": "Promotional Items",
+      "name": "Gift Sets",
+      "accent": "yl",
+      "blurb": "Curated, ready-to-gift branded sets for clients and staff.",
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        10,
+        20,
+        50
+      ],
+      "icon": "gift",
+      "leadDays": 6,
+      "basePrice": 1200,
+      "minQty": 10,
+      "step": 5,
+      "unit": "sets",
+      "image": "/api/images/img_43d2390f72eccc6f"
+    },
+    {
+      "id": "pens-diaries",
+      "cat": "Promotional Items",
+      "name": "Pens & Diaries",
+      "accent": "gd",
+      "blurb": "Branded pens and diaries — the everyday giveaway that gets used.",
+      "sides": false,
+      "setup": 300,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        50,
+        100,
+        250
+      ],
+      "icon": "pen-tool",
+      "leadDays": 5,
+      "basePrice": 120,
+      "minQty": 50,
+      "step": 25,
+      "unit": "pieces",
+      "image": "/api/images/img_3111f425ab1a75d5"
+    },
+    {
+      "id": "card-stands",
+      "cat": "Promotional Items",
+      "name": "Paper / Card Stands",
+      "accent": "nv",
+      "blurb": "Counter and floor card stands and displays for retail and events.",
+      "sides": false,
+      "setup": 400,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Standard",
+          "mult": 1
+        },
+        {
+          "name": "Premium",
+          "mult": 1.3
+        }
+      ],
+      "finishes": [
+        {
+          "name": "Screen-print logo",
+          "mult": 1
+        },
+        {
+          "name": "Foil / pad-print",
+          "mult": 1.3
+        },
+        {
+          "name": "Embroidery",
+          "mult": 1.4
+        }
+      ],
+      "colors": [
+        {
+          "name": "Full colour (CMYK)",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        25,
+        50,
+        125
+      ],
+      "icon": "store",
+      "leadDays": 4,
+      "basePrice": 220,
+      "minQty": 25,
+      "step": 25,
+      "unit": "stands",
+      "image": "/api/images/img_db5fa6cdbed79e62"
+    },
+    {
+      "id": "mp-social",
+      "cat": "Media Packages",
+      "name": "Social Starter",
+      "accent": "yl",
+      "icon": "share-2",
+      "blurb": "A month of scroll-stopping content, shot and scheduled.",
+      "features": [
+        "1 content shoot day",
+        "12 edited posts + captions",
+        "Hashtag & posting plan"
+      ],
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Full package",
+          "mult": 1
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "—",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1
+      ],
+      "leadDays": 7,
+      "basePrice": 25000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "package",
+      "image": "/api/images/img_85eaf846ed1674b3"
+    },
+    {
+      "id": "mp-shoot",
+      "cat": "Media Packages",
+      "name": "Brand Photo Shoot",
+      "accent": "cy",
+      "icon": "camera",
+      "blurb": "A half-day shoot with specialists deployed to your brand.",
+      "features": [
+        "Half-day product / brand shoot",
+        "20 retouched images",
+        "Specialist + space booked to budget"
+      ],
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Full package",
+          "mult": 1
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "—",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1
+      ],
+      "leadDays": 7,
+      "basePrice": 35000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "package"
+    },
+    {
+      "id": "mp-reel",
+      "cat": "Media Packages",
+      "name": "Reel Pack",
+      "accent": "mg",
+      "icon": "video",
+      "blurb": "Three short-form videos, shot and edited for social.",
+      "features": [
+        "3 vertical reels (15–30s)",
+        "Shooting, editing & captions",
+        "Music & motion graphics"
+      ],
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Full package",
+          "mult": 1
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "—",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1
+      ],
+      "leadDays": 10,
+      "basePrice": 45000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "package"
+    },
+    {
+      "id": "mp-launch",
+      "cat": "Media Packages",
+      "name": "Launch Film",
+      "accent": "nv",
+      "icon": "clapperboard",
+      "blurb": "A scripted brand film, concept to delivery.",
+      "features": [
+        "Concept + script",
+        "Shoot day with full crew",
+        "60–90s film + social cutdowns"
+      ],
+      "sides": false,
+      "setup": 0,
+      "sizes": [
+        {
+          "name": "Standard",
+          "mult": 1
+        }
+      ],
+      "stocks": [
+        {
+          "name": "Full package",
+          "mult": 1
+        }
+      ],
+      "finishes": [
+        {
+          "name": "None",
+          "mult": 1
+        }
+      ],
+      "colors": [
+        {
+          "name": "—",
+          "mult": 1
+        }
+      ],
+      "qtyPresets": [
+        1
+      ],
+      "leadDays": 14,
+      "basePrice": 120000,
+      "minQty": 1,
+      "step": 1,
+      "unit": "package"
+    }
+  ],
+  "offers": [
+    {
+      "id": "of1",
+      "title": "Launch your brand",
+      "desc": "Business cards + letterheads + 100 flyers — the complete starter pack.",
+      "code": "KNIGHT15",
+      "pct": 15,
+      "active": true,
+      "tone": "",
+      "corporate": false
+    },
+    {
+      "id": "of2",
+      "title": "Corporate accounts",
+      "desc": "Open a corporate account and take 10% off every order, every time.",
+      "code": "CORP10",
+      "pct": 10,
+      "active": true,
+      "tone": "alt2",
+      "corporate": true
+    },
+    {
+      "id": "of3",
+      "title": "Large-format week",
+      "desc": "All banners, roll-ups and signage this month.",
+      "code": "BIGFORMAT",
+      "pct": 20,
+      "active": true,
+      "tone": "alt",
+      "corporate": false
+    }
+  ],
+  "orders": [],
+  "leads": [],
+  "files": [],
+  "audit": [],
+  "seq": {
+    "order": 1042,
+    "lead": 318
+  },
+  "emails": [],
+  "productImages": [
+    {
+      "id": "img_85eaf846ed1674b3",
+      "stored": "img_85eaf846ed1674b3.png",
+      "type": "image/png",
+      "size": 1793395,
+      "at": 1782308055515
+    },
+    {
+      "id": "img_db5fa6cdbed79e62",
+      "stored": "img_db5fa6cdbed79e62.png",
+      "type": "image/png",
+      "size": 2198649,
+      "at": 1782307817258
+    },
+    {
+      "id": "img_3111f425ab1a75d5",
+      "stored": "img_3111f425ab1a75d5.png",
+      "type": "image/png",
+      "size": 2553981,
+      "at": 1782307682280
+    },
+    {
+      "id": "img_43d2390f72eccc6f",
+      "stored": "img_43d2390f72eccc6f.png",
+      "type": "image/png",
+      "size": 2370940,
+      "at": 1782307208962
+    },
+    {
+      "id": "img_52653267534ddea4",
+      "stored": "img_52653267534ddea4.png",
+      "type": "image/png",
+      "size": 2926644,
+      "at": 1782307023174
+    },
+    {
+      "id": "img_94ffda4391a665cd",
+      "stored": "img_94ffda4391a665cd.png",
+      "type": "image/png",
+      "size": 2605482,
+      "at": 1782306144551
+    },
+    {
+      "id": "img_40754f301723ac18",
+      "stored": "img_40754f301723ac18.png",
+      "type": "image/png",
+      "size": 2633340,
+      "at": 1782306039132
+    },
+    {
+      "id": "img_7bce6b2306506980",
+      "stored": "img_7bce6b2306506980.png",
+      "type": "image/png",
+      "size": 2067027,
+      "at": 1782305906016
+    },
+    {
+      "id": "img_cffc3fe9e111d5dd",
+      "stored": "img_cffc3fe9e111d5dd.png",
+      "type": "image/png",
+      "size": 2475893,
+      "at": 1782305692781
+    },
+    {
+      "id": "img_a26dcc033e7e54d6",
+      "stored": "img_a26dcc033e7e54d6.png",
+      "type": "image/png",
+      "size": 2090139,
+      "at": 1782305589760
+    },
+    {
+      "id": "img_e0ae7fa8c0aeeffb",
+      "stored": "img_e0ae7fa8c0aeeffb.png",
+      "type": "image/png",
+      "size": 2846972,
+      "at": 1782305393428
+    },
+    {
+      "id": "img_bdf427b6e59f5a56",
+      "stored": "img_bdf427b6e59f5a56.png",
+      "type": "image/png",
+      "size": 2125457,
+      "at": 1782305234737
+    },
+    {
+      "id": "img_51dbca1cf4002cef",
+      "stored": "img_51dbca1cf4002cef.png",
+      "type": "image/png",
+      "size": 2193700,
+      "at": 1782305023120
+    },
+    {
+      "id": "img_575d7bd721e402f8",
+      "stored": "img_575d7bd721e402f8.png",
+      "type": "image/png",
+      "size": 2140289,
+      "at": 1782304862970
+    },
+    {
+      "id": "img_d61562321f909ba6",
+      "stored": "img_d61562321f909ba6.png",
+      "type": "image/png",
+      "size": 2487621,
+      "at": 1782304640830
+    },
+    {
+      "id": "img_3994c39cebc82f15",
+      "stored": "img_3994c39cebc82f15.png",
+      "type": "image/png",
+      "size": 2312974,
+      "at": 1782304494525
+    },
+    {
+      "id": "img_cfe7f0bfbe390777",
+      "stored": "img_cfe7f0bfbe390777.png",
+      "type": "image/png",
+      "size": 2093989,
+      "at": 1782304362631
+    },
+    {
+      "id": "img_f9fabde90adaecf5",
+      "stored": "img_f9fabde90adaecf5.png",
+      "type": "image/png",
+      "size": 2143766,
+      "at": 1782304157864
+    },
+    {
+      "id": "img_d3acafee5c884fbc",
+      "stored": "img_d3acafee5c884fbc.png",
+      "type": "image/png",
+      "size": 2394889,
+      "at": 1782304029829
+    },
+    {
+      "id": "img_0b7143ad9fcaccd2",
+      "stored": "img_0b7143ad9fcaccd2.png",
+      "type": "image/png",
+      "size": 2404201,
+      "at": 1782303906773
+    },
+    {
+      "id": "img_1878ad8cd781e814",
+      "stored": "img_1878ad8cd781e814.png",
+      "type": "image/png",
+      "size": 2435483,
+      "at": 1782303529070
+    },
+    {
+      "id": "img_53c4cd363350b0c8",
+      "stored": "img_53c4cd363350b0c8.png",
+      "type": "image/png",
+      "size": 2358989,
+      "at": 1782303375286
+    },
+    {
+      "id": "img_88ab97f38ccc04c2",
+      "stored": "img_88ab97f38ccc04c2.png",
+      "type": "image/png",
+      "size": 2224697,
+      "at": 1782303241255
+    },
+    {
+      "id": "img_60f7887a2fb52624",
+      "stored": "img_60f7887a2fb52624.png",
+      "type": "image/png",
+      "size": 2345680,
+      "at": 1782303144976
+    },
+    {
+      "id": "img_e143f9b4cd30832b",
+      "stored": "img_e143f9b4cd30832b.png",
+      "type": "image/png",
+      "size": 2570886,
+      "at": 1782303019150
+    },
+    {
+      "id": "img_9142cdbc2eda6629",
+      "stored": "img_9142cdbc2eda6629.png",
+      "type": "image/png",
+      "size": 2179910,
+      "at": 1782302807379
+    },
+    {
+      "id": "img_294f8e36ef033e68",
+      "stored": "img_294f8e36ef033e68.png",
+      "type": "image/png",
+      "size": 1776426,
+      "at": 1782302693357
+    },
+    {
+      "id": "img_d7e9327fa28b2d83",
+      "stored": "img_d7e9327fa28b2d83.png",
+      "type": "image/png",
+      "size": 2062267,
+      "at": 1782302604362
+    },
+    {
+      "id": "img_bcfb938c52b1d8c1",
+      "stored": "img_bcfb938c52b1d8c1.png",
+      "type": "image/png",
+      "size": 1716944,
+      "at": 1782302431219
+    },
+    {
+      "id": "img_4225fbaae5b64f6d",
+      "stored": "img_4225fbaae5b64f6d.png",
+      "type": "image/png",
+      "size": 1915591,
+      "at": 1782302182811
+    },
+    {
+      "id": "img_863450915cbd87e0",
+      "stored": "img_863450915cbd87e0.png",
+      "type": "image/png",
+      "size": 1909650,
+      "at": 1782301919470
+    },
+    {
+      "id": "img_2791f9b65f1867e5",
+      "stored": "img_2791f9b65f1867e5.png",
+      "type": "image/png",
+      "size": 2537090,
+      "at": 1782301793320
+    },
+    {
+      "id": "img_d05f856a26b61a1e",
+      "stored": "img_d05f856a26b61a1e.png",
+      "type": "image/png",
+      "size": 2396269,
+      "at": 1782301681433
+    },
+    {
+      "id": "img_d6624d5297c4933a",
+      "stored": "img_d6624d5297c4933a.png",
+      "type": "image/png",
+      "size": 2221103,
+      "at": 1782301558841
+    },
+    {
+      "id": "img_3e2e22d160d48c66",
+      "stored": "img_3e2e22d160d48c66.png",
+      "type": "image/png",
+      "size": 2180469,
+      "at": 1782301465183
+    },
+    {
+      "id": "img_ada4906b6165679a",
+      "stored": "img_ada4906b6165679a.png",
+      "type": "image/png",
+      "size": 1945544,
+      "at": 1782301380912
+    },
+    {
+      "id": "img_33bf0c0a09289476",
+      "stored": "img_33bf0c0a09289476.png",
+      "type": "image/png",
+      "size": 2754890,
+      "at": 1782301273882
+    },
+    {
+      "id": "img_5653517fc951f50c",
+      "stored": "img_5653517fc951f50c.png",
+      "type": "image/png",
+      "size": 2138238,
+      "at": 1782301162814
+    },
+    {
+      "id": "img_fd12f61b9be469dd",
+      "stored": "img_fd12f61b9be469dd.png",
+      "type": "image/png",
+      "size": 2020923,
+      "at": 1782300912684
+    },
+    {
+      "id": "img_0de7602c4382befc",
+      "stored": "img_0de7602c4382befc.png",
+      "type": "image/png",
+      "size": 1866670,
+      "at": 1782300819117
+    },
+    {
+      "id": "img_856b25fce2a73779",
+      "stored": "img_856b25fce2a73779.png",
+      "type": "image/png",
+      "size": 1792765,
+      "at": 1782300724709
+    },
+    {
+      "id": "img_b5c4d59d38619de9",
+      "stored": "img_b5c4d59d38619de9.png",
+      "type": "image/png",
+      "size": 1796547,
+      "at": 1782300405282
+    },
+    {
+      "id": "img_4f3b750adb61d101",
+      "stored": "img_4f3b750adb61d101.png",
+      "type": "image/png",
+      "size": 1815393,
+      "at": 1782300307801
+    },
+    {
+      "id": "img_d5bad679d48684dc",
+      "stored": "img_d5bad679d48684dc.png",
+      "type": "image/png",
+      "size": 2054498,
+      "at": 1782300204155
+    },
+    {
+      "id": "img_13edb5b56450aad2",
+      "stored": "img_13edb5b56450aad2.png",
+      "type": "image/png",
+      "size": 2125084,
+      "at": 1782300061140
+    },
+    {
+      "id": "img_5c096c92bfc80754",
+      "stored": "img_5c096c92bfc80754.png",
+      "type": "image/png",
+      "size": 1967432,
+      "at": 1782299811603
+    },
+    {
+      "id": "img_9e962295de5cd9a1",
+      "stored": "img_9e962295de5cd9a1.png",
+      "type": "image/png",
+      "size": 1896358,
+      "at": 1782299646897
+    },
+    {
+      "id": "img_01b1063e67e0e562",
+      "stored": "img_01b1063e67e0e562.png",
+      "type": "image/png",
+      "size": 1723616,
+      "at": 1782299460991
+    },
+    {
+      "id": "img_57657b28df6e3ac2",
+      "stored": "img_57657b28df6e3ac2.png",
+      "type": "image/png",
+      "size": 1989332,
+      "at": 1782299210309
+    },
+    {
+      "id": "img_d76b185cee8aa4d4",
+      "stored": "img_d76b185cee8aa4d4.png",
+      "type": "image/png",
+      "size": 2238998,
+      "at": 1782295321591
+    },
+    {
+      "id": "img_2c4fd64828039ea8",
+      "stored": "img_2c4fd64828039ea8.png",
+      "type": "image/png",
+      "size": 2282019,
+      "at": 1782294940494
+    },
+    {
+      "id": "img_d5c8d64fa6058610",
+      "stored": "img_d5c8d64fa6058610.png",
+      "type": "image/png",
+      "size": 2222197,
+      "at": 1782294819532
+    },
+    {
+      "id": "img_b58c91cfa536aa7a",
+      "stored": "img_b58c91cfa536aa7a.png",
+      "type": "image/png",
+      "size": 2316732,
+      "at": 1782294688415
+    },
+    {
+      "id": "img_cba12aab4e61e57f",
+      "stored": "img_cba12aab4e61e57f.png",
+      "type": "image/png",
+      "size": 2320298,
+      "at": 1782294577713
+    },
+    {
+      "id": "img_047f6651702f2124",
+      "stored": "img_047f6651702f2124.png",
+      "type": "image/png",
+      "size": 2320461,
+      "at": 1782294445324
+    },
+    {
+      "id": "img_5ba47f9d1470df5c",
+      "stored": "img_5ba47f9d1470df5c.png",
+      "type": "image/png",
+      "size": 2328401,
+      "at": 1782294313516
+    },
+    {
+      "id": "img_4ed927661a627cbc",
+      "stored": "img_4ed927661a627cbc.png",
+      "type": "image/png",
+      "size": 2390942,
+      "at": 1782294170717
+    },
+    {
+      "id": "img_b103c1002da24364",
+      "stored": "img_b103c1002da24364.png",
+      "type": "image/png",
+      "size": 2410568,
+      "at": 1782122587791
+    },
+    {
+      "id": "img_efae8619cabb8a55",
+      "stored": "img_efae8619cabb8a55.png",
+      "type": "image/png",
+      "size": 2378806,
+      "at": 1782122240813
+    },
+    {
+      "id": "img_71cc27ca8f10a8f1",
+      "stored": "img_71cc27ca8f10a8f1.png",
+      "type": "image/png",
+      "size": 2384830,
+      "at": 1782122056753
+    },
+    {
+      "id": "img_b1d95a1375921239",
+      "stored": "img_b1d95a1375921239.png",
+      "type": "image/png",
+      "size": 2360923,
+      "at": 1782121825901
+    },
+    {
+      "id": "img_90fd983e3faf1b01",
+      "stored": "img_90fd983e3faf1b01.png",
+      "type": "image/png",
+      "size": 1827721,
+      "at": 1782121630365
+    },
+    {
+      "id": "img_96eac9f34ab950ae",
+      "stored": "img_96eac9f34ab950ae.png",
+      "type": "image/png",
+      "size": 1767940,
+      "at": 1782121460649
+    },
+    {
+      "id": "img_8cc60091282d9910",
+      "stored": "img_8cc60091282d9910.png",
+      "type": "image/png",
+      "size": 1857402,
+      "at": 1782121330926
+    },
+    {
+      "id": "img_afd999d947a9f953",
+      "stored": "img_afd999d947a9f953.png",
+      "type": "image/png",
+      "size": 2396622,
+      "at": 1782121139822
+    },
+    {
+      "id": "img_a522a1a9de3f7603",
+      "stored": "img_a522a1a9de3f7603.png",
+      "type": "image/png",
+      "size": 1894042,
+      "at": 1782120966950
+    },
+    {
+      "id": "img_4838a1811c8f2575",
+      "stored": "img_4838a1811c8f2575.png",
+      "type": "image/png",
+      "size": 2148208,
+      "at": 1782120818376
+    },
+    {
+      "id": "img_599f8fbe95a3dc31",
+      "stored": "img_599f8fbe95a3dc31.png",
+      "type": "image/png",
+      "size": 1792563,
+      "at": 1782120696222
+    },
+    {
+      "id": "img_95f2caef8685403f",
+      "stored": "img_95f2caef8685403f.png",
+      "type": "image/png",
+      "size": 1967496,
+      "at": 1782120511004
+    },
+    {
+      "id": "img_feb61ce9f603a0b9",
+      "stored": "img_feb61ce9f603a0b9.png",
+      "type": "image/png",
+      "size": 1624231,
+      "at": 1782120361882
+    },
+    {
+      "id": "img_d9003621b4565015",
+      "stored": "img_d9003621b4565015.png",
+      "type": "image/png",
+      "size": 2209098,
+      "at": 1782120190436
+    },
+    {
+      "id": "img_52f9222a62b4458b",
+      "stored": "img_52f9222a62b4458b.png",
+      "type": "image/png",
+      "size": 70,
+      "at": 1781854710420
+    },
+    {
+      "id": "img_baf59d9ef7d634f0",
+      "stored": "img_baf59d9ef7d634f0.svg",
+      "type": "image/svg+xml",
+      "size": 400,
+      "at": 1781852658018
+    }
+  ]
+}

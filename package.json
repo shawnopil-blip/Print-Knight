@@ -1,0 +1,13 @@
+{
+  "name": "print-knight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Print Knight storefront + receiver panel, ready for Vercel serverless hosting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "vercel-build": "node -e \"console.log('No build step required')\""
+  },
+  "engines": { "node": ">=18" }
+}
